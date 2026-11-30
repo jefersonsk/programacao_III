@@ -1,0 +1,16 @@
+.botao-tecla {
+  width: 40px;
+  height: 40px;  
+}
+
+.caixa-texto {
+  width: 35px;
+  height: 34px;
+}
+
+.tecla {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-direction: row;
+}
